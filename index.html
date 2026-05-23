@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>🌷 Jardín de ánimos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Saludo inicial -->
+    <div id="greeting-card" class="greeting-card">
+      <h1 id="greeting-text" class="greeting-title">🌼 Hola</h1>
+      <p id="personal-message" class="greeting-message"></p>
+      <p class="greeting-instruction">toca cualquier lugar para hacer crecer una flor ✨</p>
+    </div>
+
+    <!-- El jardín principal -->
+    <div id="garden" class="garden"></div>
+
+    <!-- Botones -->
+    <button id="extra-btn" class="extra-button">💛 un poquito más de luz</button>
+    <button id="blackout-btn" class="extra-button blackout-button">🖤 click aquí</button>
+
+    <!-- Mensaje grande flotante -->
+    <div id="big-message" class="big-message hidden"></div>
+
+    <!-- Pétalos flotantes -->
+    <div id="petals-container" class="petals-layer"></div>
+  </div>
+
+  <!-- Overlay negro (el nuevo espacio interactivo) -->
+  <div id="black-overlay" class="black-overlay hidden">
+    <div id="visualizer" class="visualizer"></div>
+    
+    <!-- 🌸 NUEVO: jardín oscuro donde crecerán flores -->
+    <div id="dark-garden" class="dark-garden"></div>
+    
+    <!-- 🖤 Frase fija en este modo -->
+    <div id="dark-phrase" class="dark-phrase">desprimete muñeca</div>
+  </div>
+
+  <!-- Player de YouTube (oculto) -->
+  <div id="player-container" style="position:absolute;top:-9999px;left:-9999px;"></div>
+
+  <script src="app.js"></script>
+  <!-- YouTube IFrame API -->
+  <script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>
